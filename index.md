@@ -7,10 +7,10 @@ body_class: page-home
   <canvas id="hero-graph" class="hero-graph" aria-hidden="true"></canvas>
   <div class="band-inner hero">
     <div class="hero-text">
-      <span class="eyebrow">Postdoctoral Scholar · University of Chicago</span>
+      <span class="eyebrow">Bioinformatician · University of Chicago</span>
       <h1 class="hero-title">Computational spatial biology, multiplex imaging, and quantitative tissue modeling.</h1>
       <p class="hero-lead">
-        I am a postdoctoral scholar at the University of Chicago specializing in spatial omics and high-dimensional multiplex imaging data. My work focuses on quantitative modeling of tissue architecture, cell neighborhoods, and immune microenvironment organization.
+        I am a bioinformatician at the University of Chicago specializing in machine learning for tissue imaging, spatial transcriptomics, and single-cell genomics. My work focuses on quantitative modeling of tissue architecture, cell neighborhoods, and immune microenvironment organization.
       </p>
       <p class="hero-lead">
         I build scalable analysis pipelines for cell segmentation, phenotyping, spatial network modeling, and inflammation trajectory analysis to uncover spatial biomarkers and disease-associated tissue states.
@@ -53,6 +53,11 @@ body_class: page-home
     <div class="experience-list" data-timeline>
       <article class="experience-item">
         <span class="timeline-label">Now</span>
+        <h3>Bioinformatician, University of Chicago</h3>
+        <p>Disease trajectory modeling for lupus nephritis, Xenium spatial transcriptomics, and single-cell RNA and TCR analysis of T-cell clonal expansion and development.</p>
+      </article>
+      <article class="experience-item">
+        <span class="timeline-label">Postdoc</span>
         <h3>Postdoctoral Scholar, University of Chicago</h3>
         <p>Computational spatial biology focused on multiplex imaging, tissue architecture, cell neighborhoods, and immune microenvironment modeling.</p>
       </article>

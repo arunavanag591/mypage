@@ -18,7 +18,10 @@ body_class: page-standard
 
 
 ## Article
-1. ["Spatial immune cells profiling detects disease-specific immune microenvironment in IgG4-related kidney disease" (WCN26-3745).](<https://www.kireports.org/article/S2468-0249(26)01601-3/fulltext>) Kidney International Reports.
+1. [Hara, S., Ai, J., Cao, T., Torcasso, M., Walsh, B., Nag, A., et al. (2026). "Complex spatial immune cell architectures in IgG4-related tubulointerstitial nephritis." Kidney International Reports, 107224.](https://www.sciencedirect.com/science/article/pii/S2468024926034571)
+
+## Under review
+1. Nag, A., Ai, J., Cao, T., Li, J., Torcasso, M. S., & Clark, M. R. "TAPER-HE: Robust whole-slide registration of post-CODEX H&E to same-section high-plex CODEX images." Bioinformatics.
 
 
 ## Thesis
