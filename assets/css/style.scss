@@ -701,6 +701,25 @@ body {
   text-transform: uppercase;
 }
 
+.timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-bottom: 8px;
+}
+
+.timeline-meta .timeline-label {
+  margin-bottom: 0;
+}
+
+.timeline-date {
+  color: var(--blue-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
 .experience-item h3 {
   margin: 0 0 8px;
   font-size: 1.08rem;
@@ -717,6 +736,7 @@ body {
 .experience-item:nth-child(2) { --ti: 1; }
 .experience-item:nth-child(3) { --ti: 2; }
 .experience-item:nth-child(4) { --ti: 3; }
+.experience-item:nth-child(5) { --ti: 4; }
 
 .experience-list.timeline-ready .experience-item::before {
   transform: scale(0);

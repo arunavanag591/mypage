@@ -52,27 +52,27 @@ body_class: page-home
     </div>
     <div class="experience-list" data-timeline>
       <article class="experience-item">
-        <span class="timeline-label">Now</span>
+        <div class="timeline-meta"><span class="timeline-label">Now</span><span class="timeline-date">Dec 2026 – Present</span></div>
         <h3>Bioinformatician, University of Chicago</h3>
         <p>Disease trajectory modeling for lupus nephritis, Xenium spatial transcriptomics, and single-cell RNA and TCR analysis of T-cell clonal expansion and development.</p>
       </article>
       <article class="experience-item">
-        <span class="timeline-label">Postdoc</span>
+        <div class="timeline-meta"><span class="timeline-label">Postdoc</span><span class="timeline-date">May 2025 – Dec 2026</span></div>
         <h3>Postdoctoral Scholar, University of Chicago</h3>
         <p>Computational spatial biology focused on multiplex imaging, tissue architecture, cell neighborhoods, and immune microenvironment modeling.</p>
       </article>
       <article class="experience-item">
-        <span class="timeline-label">Ph.D.</span>
+        <div class="timeline-meta"><span class="timeline-label">Ph.D.</span><span class="timeline-date">Jan 2020 – May 2025</span></div>
         <h3>Computer Science, University of Nevada, Reno</h3>
         <p>Developed predictive models from large noisy real-world datasets using statistical analysis, machine learning, deep learning, and physically grounded simulation.</p>
       </article>
       <article class="experience-item">
-        <span class="timeline-label">Industry</span>
+        <div class="timeline-meta"><span class="timeline-label">Industry</span><span class="timeline-date">Sep 2017 – Dec 2019</span></div>
         <h3>Senior Research Engineer, ROS-Industrial Asia Pacific</h3>
         <p>Built industrial robotics applications spanning computer vision, autonomous navigation, machine learning, and virtual reality-enabled training systems.</p>
       </article>
       <article class="experience-item">
-        <span class="timeline-label">M.S.</span>
+        <div class="timeline-meta"><span class="timeline-label">M.S.</span><span class="timeline-date">2016</span></div>
         <h3>Electrical Engineering, North Carolina State University</h3>
         <p>Worked on vision-guided collaborative robotics and motion planning for manufacturing systems using point cloud processing and computer vision.</p>
       </article>
